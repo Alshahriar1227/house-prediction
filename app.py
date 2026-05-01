@@ -1,6 +1,7 @@
 import gradio as gr
 import pandas as pd
 import pickle
+# rakib
 
 # Load trained model
 with open('house_price_prediction_model (1).pkl', 'rb') as file:
